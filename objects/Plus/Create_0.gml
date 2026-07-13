@@ -1,0 +1,1 @@
+doubleJump=false;
