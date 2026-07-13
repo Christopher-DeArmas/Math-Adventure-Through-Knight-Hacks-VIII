@@ -5,10 +5,6 @@ hackathon. You play as a Knight who clears numbered targets and collects math-op
 to make it through four hand-built levels. All movement, physics, and collision are hand-coded in
 GameMaker Language (GML) — no built-in physics engine.
 
-> _Add a gameplay GIF or screenshot here — it's the first thing anyone looks at. Record a short
-> clip of a level, drop it in a `screenshots/` folder, and reference it like:_
-> `![Gameplay](screenshots/gameplay.gif)`
-
 ---
 
 ## Gameplay
@@ -66,7 +62,7 @@ The core movement and physics live in `objects/KnightObj/Step_0.gml`; player sta
 
 ## About
 
-Built solo at Knight Hacks VIII (October 2025).
+Built with Justin Qiu at Knight Hacks VIII (October 2025).
 
 **Christopher De Armas** — [GitHub](https://github.com/Christopher-DeArmas) ·
 [LinkedIn](https://linkedin.com/in/christopherdearmas)
